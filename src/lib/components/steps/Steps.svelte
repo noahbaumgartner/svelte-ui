@@ -126,6 +126,7 @@
 			width: 22px;
 			height: 22px;
 			border-radius: var(--radius-full);
+			corner-shape: round;
 			background-color: var(--color-surface);
 			color: var(--color-text-muted);
 			font-size: 12px;

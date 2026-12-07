@@ -49,6 +49,7 @@
 			background-color: var(--color-surface-hover);
 			border: 1px solid transparent;
 			border-radius: 50%;
+			corner-shape: round;
 			outline: none;
 			cursor: pointer;
 			transition:
@@ -76,6 +77,7 @@
 			inset: 4.5px;
 			background-color: var(--color-accent-foreground);
 			border-radius: 50%;
+			corner-shape: round;
 			pointer-events: none;
 			transform: scale(0);
 			transition: transform 200ms ease;

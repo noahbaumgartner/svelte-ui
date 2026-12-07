@@ -198,6 +198,7 @@
 			height: 12px;
 			margin: 0 6px;
 			border-radius: var(--radius-full);
+			corner-shape: round;
 			background: linear-gradient(
 				to right,
 				#f00 0%,
@@ -228,6 +229,7 @@
 			box-sizing: border-box;
 			border: 2px solid #fff;
 			border-radius: var(--radius-full);
+			corner-shape: round;
 			box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
 			transform: translate(-50%, -50%);
 			pointer-events: none;

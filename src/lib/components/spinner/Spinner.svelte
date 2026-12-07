@@ -60,6 +60,13 @@
 			border-radius: 30%;
 		}
 
+		@supports (corner-shape: squircle) {
+			.spinner::before,
+			.spinner::after {
+				border-radius: 45%;
+			}
+		}
+
 		/* Track */
 		.spinner::before {
 			opacity: 0.2;

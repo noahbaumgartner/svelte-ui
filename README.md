@@ -94,7 +94,7 @@ In your own CSS, read the resolved tokens (`--color-base`, `--color-ink`, `--col
 Two limits to know about:
 
 - Set the variables on `:root`. The derived colours are computed there, so setting `--ui-accent` on a single element does not recolour what is inside it.
-- Corner radii are internal for now: the components use the `--radius-*` scale from `tokens.css`, which is not meant to be configured yet.
+- Corner radii are internal for now: the components use the `--radius-*` scale from `tokens.css`, which is not meant to be configured yet. Where the browser supports `corner-shape`, `tokens.css` draws every rounded corner on the page as a squircle and uses larger radii to match; other browsers show round corners. Set `corner-shape: round` on elements that should stay circular.
 
 ### Page defaults
 

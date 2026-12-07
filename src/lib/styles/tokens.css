@@ -85,6 +85,29 @@
 		--color-destructive: var(--ui-destructive-dark, #f87171);
 	}
 
+	/* Squircle corners. A squircle looks tighter than an arc of the same radius, so the radii
+	   grow with it. Browsers without corner-shape keep the round corners and sizes above.
+	   Circles and pills set corner-shape: round themselves. */
+	@supports (corner-shape: squircle) {
+		:root {
+			--radius-2xs: 3px;
+			--radius-xs: 6px;
+			--radius-sm: 9px;
+			--radius-md: 12px;
+			--radius-lg: 15px;
+			--radius-xl: 18px;
+			--radius-2xl: 21px;
+			--radius-3xl: 24px;
+			--radius-4xl: 30px;
+		}
+
+		*,
+		*::before,
+		*::after {
+			corner-shape: squircle;
+		}
+	}
+
 	/* Page-coloured track, light handle. Standard properties let macOS draw its
 	   rounded overlay scrollbar, which only shows while scrolling. */
 	:root {

@@ -250,6 +250,7 @@
 		/* Pill with a label, circle when icon-only */
 		.button--overlay {
 			border-radius: var(--radius-full);
+			corner-shape: round;
 			background-color: color-mix(in srgb, var(--color-surface) 60%, transparent);
 			-webkit-backdrop-filter: blur(8px);
 			backdrop-filter: blur(8px);

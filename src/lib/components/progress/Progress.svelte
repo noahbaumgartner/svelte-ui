@@ -52,6 +52,7 @@
 			overflow: hidden;
 			background-color: var(--color-surface);
 			border-radius: var(--radius-full);
+			corner-shape: round;
 		}
 
 		.progress--sm {
@@ -66,6 +67,7 @@
 			height: 100%;
 			background-color: var(--color-accent);
 			border-radius: inherit;
+			corner-shape: inherit;
 			transition: width 300ms ease;
 		}
 

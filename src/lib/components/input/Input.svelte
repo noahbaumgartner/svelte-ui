@@ -324,6 +324,7 @@
 			height: 24px;
 			margin: 0;
 			border-radius: var(--radius-sm);
+			corner-shape: squircle;
 			background:
 				linear-gradient(45deg, transparent 46%, var(--color-text) 46% 54%, transparent 54%),
 				linear-gradient(-45deg, transparent 46%, var(--color-text) 46% 54%, transparent 54%),
@@ -354,11 +355,13 @@
 		.input::-webkit-color-swatch {
 			border: none;
 			border-radius: var(--radius-sm);
+			corner-shape: squircle;
 		}
 
 		.input::-moz-color-swatch {
 			border: none;
 			border-radius: var(--radius-sm);
+			corner-shape: squircle;
 		}
 
 		/* Number and date/time types: custom buttons replace the native spinners and picker icon */

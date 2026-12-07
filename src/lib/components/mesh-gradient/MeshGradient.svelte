@@ -77,6 +77,7 @@
 		.mesh-gradient-blob {
 			position: absolute;
 			border-radius: 50%;
+			corner-shape: round;
 			transform: translate(-50%, -50%);
 			background-color: var(--mesh-color);
 		}
